@@ -29,7 +29,6 @@
 .pageContainer{
   display: flex;
   height: 100vh;
-  overflow:scroll
 }
 
 .pageGrid {
@@ -76,16 +75,20 @@
 .rightColumn {
   grid-area: 1/2/2/3;
   max-height: 100vh;
+  overflow: scroll;
 }
 
 .contentGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-  grid-template-rows: repeat(3);
+  grid-template-columns: repeat(auto-fit, minmax(25vw, 1fr));
+  grid-template-rows: repeat(auto-fit, minmax(20vh, 1fr));
   gap: 1em;
-  /* overflow: scroll; */
-  height: 100%;
   padding: 1em;
+}
+
+.photoGrid {
+  grid-area: auto/1/auto/3;
+  background-color:grey;
 }
 
 .content {
